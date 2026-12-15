@@ -1,0 +1,11 @@
+def linearSearch(arr,t):
+    for i in range(len(arr)):
+        if arr[i] == t:
+            print("Elements found in index", i)
+            break
+    else:
+        print("Elements not found")
+l_numbers = [10,20,30,40,50]
+target = 30
+linearSearch(l_numbers, target)
+    
